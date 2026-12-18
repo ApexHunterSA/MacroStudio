@@ -1,0 +1,4 @@
+PyQt6>=6.5.0
+evdev>=1.6.0; sys_platform == "linux"
+python-uinput>=0.11.2; sys_platform == "linux"
+pynput>=1.7.6; sys_platform == "win32"
